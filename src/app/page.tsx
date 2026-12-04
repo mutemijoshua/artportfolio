@@ -6,8 +6,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { site, whatsappLink } from "@/content/site";
-import { getAllArtworks, getArtwork, getFeatured } from "@/lib/artworks";
+import { getAllArtworks, getFeatured } from "@/lib/artworks";
 import { ButtonLink, SectionTitle } from "@/components/ui";
+import { HeroCarousel } from "@/components/HeroCarousel";
 
 export default function HomePage() {
   return (
@@ -24,41 +25,19 @@ export default function HomePage() {
   );
 }
 
-/** Big dark opening section: your name, tagline, two buttons and one artwork. */
+/** Dark opening section: your tagline and the turning cylinder of paintings. */
 function Hero() {
-  const artwork = getArtwork(site.heroArtwork) ?? getAllArtworks()[0];
+  // The first `heroCount` pieces from artworks.ts, in that order
+  const artworks = getAllArtworks().slice(0, site.heroCount);
 
   return (
-    <section className="bg-charcoal text-chalk">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 sm:px-8 sm:py-24 lg:grid-cols-[1.1fr_1fr] lg:gap-20">
-        <div>
-          <h1 className="display text-5xl sm:text-7xl lg:text-8xl">{site.name}</h1>
-          <p className="mt-6 font-serif text-2xl italic text-chalk-muted sm:text-3xl">{site.tagline}</p>
-          <div className="mt-10 flex flex-wrap gap-4">
-            <ButtonLink href="/gallery">View the gallery</ButtonLink>
-            <ButtonLink href="/commissions" variant="outline-light">
-              Commission a piece
-            </ButtonLink>
-          </div>
-        </div>
-
-        {artwork && (
-          <figure>
-            <Link href={`/work/${artwork.slug}`} className="block">
-              <Image
-                src={artwork.image}
-                alt={artwork.alt}
-                placeholder="blur"
-                loading="eager"
-                sizes="(min-width: 1024px) 45vw, 100vw"
-                className="mx-auto h-auto max-h-[70dvh] w-auto object-contain shadow-2xl shadow-black/40"
-              />
-            </Link>
-            <figcaption className="mt-4 text-center text-sm text-chalk-muted">
-              <span className="font-serif text-base italic text-chalk">{artwork.title}</span>, {artwork.medium}, {artwork.year}
-            </figcaption>
-          </figure>
-        )}
+    <section className="overflow-hidden bg-charcoal pb-16 pt-12 text-chalk sm:pb-20 sm:pt-14">
+      <h1 className="mx-auto max-w-3xl px-4 text-center font-serif text-3xl italic leading-tight text-chalk sm:text-4xl">
+        <span className="sr-only">{site.name}: </span>
+        {site.tagline}
+      </h1>
+      <div className="mt-2 sm:mt-4">
+        <HeroCarousel artworks={artworks} />
       </div>
     </section>
   );
@@ -84,7 +63,7 @@ function Intro() {
         </div>
         <div className="mt-10">
           <ButtonLink href="/about" variant="outline">
-            Read more
+            Read more about {site.firstName}
           </ButtonLink>
         </div>
       </div>

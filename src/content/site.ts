@@ -9,44 +9,45 @@
 import portrait from "./images/portrait.jpg";
 
 export const site = {
-  name: "Joshua Mutua",
+  name: "Your Name",
   /** Used in headings like "Who is …?" and "Read more about …" */
-  firstName: "Joshua",
-  // The line under your name in the big hero at the top of the home page.
-  tagline: "Paintings and drawings crafted from the soul",
+  firstName: "Your Name",
+  // The line under your name at the top of the home page.
+  tagline: "Paintings and drawings from Nairobi",
   // Used in Google results and link previews.
   description:
-    " original paintings, drawings and commissions from Nairobi, Kenya.",
+    "Portfolio of Your Name — original paintings, drawings and commissions from Nairobi, Kenya.",
   // Your live URL once deployed (used for the sitemap and link previews).
-  url: "https://artportfolio-lovat.vercel.app/",
+  url: "https://your-domain.vercel.app",
   location: "Nairobi, Kenya",
 
   photo: portrait,
   photoAlt: "Portrait of Your Name in the studio",
 
-  // The artwork shown large in the home page hero (its slug from artworks.ts).
-  heroArtwork: "Serenity",
+  // How many paintings turn in the home page cylinder (taken from the top of artworks.ts).
+  // 6–10 looks best.
+  heroCount: 10,
 
   // ── Contact ───────────────────────────────────────────────
-  email: "joshuamutua555@gmail.com",
+  email: "hello@example.com",
   // WhatsApp number in international format: country code + number,
   // no "+", no spaces, no leading 0.  0712 345 678  →  "254712345678"
-  whatsapp: "254742764477",
+  whatsapp: "254700000000",
 
   // Social links, shown as icons in the top bar and footer.
   // platform must be one of: instagram, tiktok, facebook, youtube, x
   // Remove any you don't use.
   socials: [
-    { platform: "instagram", label: "Instagram", href: "https://www.instagram.com/herman.s.kraft" },
-    { platform: "tiktok", label: "TikTok", href: "https://www.tiktok.com/@herman.s.kraft?_r=1&_t=ZS-9AY0TWmnpZA" },
-    { platform: "facebook", label: "Facebook", href: "https://www.facebook.com/Herman.s.Kraft" },
+    { platform: "instagram", label: "Instagram", href: "https://www.instagram.com/yourhandle" },
+    { platform: "tiktok", label: "TikTok", href: "https://www.tiktok.com/@yourhandle" },
+    { platform: "facebook", label: "Facebook", href: "https://www.facebook.com/yourpage" },
   ] as Social[],
 
   // ── Home page ─────────────────────────────────────────────
   // The "Who is …?" section. Keep it to two short paragraphs.
   intro: [
-    "I'm a painter,Web designer, software developer based in Nairobi. By day I work in tech; in the evenings I gather any of the will power that is left, sit down behind my desk and sketch, draw or paint.",
-    "My work moves between quick studies on paper and larger pieces on canvas or on paper, and I take on a small number of commissions each year.",
+    "I'm a painter based in Nairobi. I paint the city I live in: matatus at night, markets at noon, the colour of the soil after rain.",
+    "My work moves between quick studies on paper and larger pieces on canvas, and I take on a small number of commissions each year.",
   ],
 
   // Optional studio / process video on the home page.
@@ -58,48 +59,51 @@ export const site = {
   // words from collectors, curators or clients (with their permission), or
   // delete them all to hide the section.
   testimonials: [
-   
     {
-      quote: "The commission processs was clear and smooth.Delivered perfectly even before the deadline.I highly recommend",
-      name: "Damaris",
-      role: "Client",
+      quote: "Replace this with a short quote from a collector about a piece they bought.",
+      name: "Collector's name",
+      role: "Collector, Nairobi",
     },
     {
-      quote: "Thankyou Joe for drawing me.Am happy to see myself in this image",
-      name: "Herman",
+      quote: "Replace this with a quote from a curator, gallery or event you showed with.",
+      name: "Curator's name",
+      role: "Gallery or event",
+    },
+    {
+      quote: "Replace this with a quote from a commission client about working with you.",
+      name: "Client's name",
       role: "Commission client",
     },
   ],
 
   // A short line of yours shown in the footer. Delete the text to hide it.
-  footerQuote: "Every artwork starts as a small decision, and then another...",
+  footerQuote: "Every painting starts as a small decision, and then another.",
 
   // ── About page ────────────────────────────────────────────
   // Each string is one paragraph.
   bio: [
-    "I'm  what you would call a part time artist.During the day, I am sitted behind a computer somewhere serving the system.At night, I sit behind my desk and serve my dream.All my practices feed each other more than I expected: they  are about building something, one small decision at a time,and knowing when to stop.",
-    "My art practice cuts across different mediums, but mostly I use charcoal, pencils and acrylics depending on the piece that I am working on.",
-    "Most of the work here starts as quick studies on paper and some of it grows into larger pieces on paper or canvas.",
+    "I paint the everyday city: street corners, crowded stages, light through a window.",
+    "Most pieces start as quick studies on paper, made on the spot, and some grow into larger paintings on canvas back in the studio.",
     "I'm open to commissions, collaborations and group shows.",
   ],
 
   // Optional exhibitions / events list on the About page. Delete entries you don't need.
   exhibitions: [
-
-    { year: "2024", title: "exhibition", place: "Jasper Art gallery" },
+    { year: "2026", title: "Group show (placeholder)", place: "A gallery, Nairobi" },
+    { year: "2025", title: "Open studio (placeholder)", place: "Your studio" },
   ],
 
   // ── Commissions page ──────────────────────────────────────
   commissions: {
     intro:
-      "I draw a small number of commissions each year, portraits and concept pieces that matter to you, or a piece made for a particular wall.",
+      "I paint a small number of commissions each year — portraits, places that matter to you, or a piece made for a particular wall.",
     steps: [
       { title: "Get in touch", text: "Message me on WhatsApp or email with what you have in mind, the size, and any photos or references." },
       { title: "Agree the details", text: "We settle the size, medium, price and timeline. A deposit secures your place in the schedule." },
       { title: "Sketch and progress", text: "I share a first sketch for your feedback, then progress photos as the painting develops." },
       { title: "Delivery", text: "Once the final payment is made, the finished piece is delivered in Nairobi or shipped to you." },
     ],
-    note: "Typical turnaround is 3–6 weeks depending on size. Prices range from 6000 Ksh upwards depending on the size of the artwork.",
+    note: "Typical turnaround is 3–6 weeks depending on size. Prices on request.",
   },
 };
 

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { site } from "@/content/site";
-import { NavLink } from "./NavLink";
 import { navItems } from "@/lib/nav";
+import { NavLink } from "./NavLink";
 import { MobileMenu } from "./MobileMenu";
 import { SocialIcons } from "./SocialIcons";
 
